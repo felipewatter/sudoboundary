@@ -7,7 +7,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'v1.0.0'
+VERSION = 'v1.0.1'
 EXCLUDE = {'.git', '.venv', '__pycache__', '.pytest_cache', '.ruff_cache', 'dist', 'build', '.mypy_cache'}
 
 

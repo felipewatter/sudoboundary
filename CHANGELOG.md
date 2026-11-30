@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1] - 2026-11-30
+
+- Atualiza checkout e setup-python após aprovação do CI.
+- Sincroniza a versão do pacote, CLI, relatórios e artefatos.
+- Publicação condicionada à matriz aprovada e ao HEAD atual da main.
+
+
 ## [1.0.0] - 2026-11-10
 
 - Primeira versão pública proposta: avaliação offline e determinística de uma política declarativa simplificada.

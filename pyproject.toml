@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sudoboundary"
-version = "1.0.0"
+version = "1.0.1"
 description = "Offline privileged command policy regression gate for Linux operational security"
 requires-python = ">=3.11"
 readme = "README.md"

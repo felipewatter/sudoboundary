@@ -22,7 +22,7 @@ O retorno esperado é `1` (**mudança bloqueada**), não falha técnica. O retor
 
 - `push` na `main`: workflow dispara matriz Ubuntu/Windows x Python 3.11/3.13.
 - Cada célula instala o pacote, executa unittest, compila sintaxe e verifica cenários positivo e negativo.
-- O job de release está condicionado ao sucesso de toda a matriz; só opera em push na `main`, com permissão de escrita restrita ao job. Na primeira execução aprovada, cria a tag `v1.0.0` e publica o release. Se a versão já existir, não sobrescreve artefatos.
+- O job de release está condicionado ao sucesso de toda a matriz; só opera em push na `main`, com permissão de escrita restrita ao job. Na primeira execução aprovada, cria a tag `v1.0.1` e publica o release. Se a versão já existir, não sobrescreve artefatos.
 - O workflow gera ZIP e SHA-256 e cria release via `gh release create --target "$GITHUB_SHA"`.
 - **Até a execução real no GitHub, nenhuma célula de CI, release ou link remoto é considerada validada.**
 

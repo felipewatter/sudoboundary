@@ -13,7 +13,7 @@ import stat
 from pathlib import Path
 from typing import Any
 
-VERSION = '1.0.0'
+VERSION = '1.0.1'
 MAX_BYTES = 2_000_000
 MAX_RULES = 2_000
 MAX_REQUESTS = 5_000

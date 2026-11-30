@@ -10,7 +10,7 @@
 [![SARIF](https://img.shields.io/badge/relat%C3%B3rios-SARIF%202.1.0-purple.svg)](docs/ARCHITECTURE.md)
 [![Offline](https://img.shields.io/badge/runtime-offline-success.svg)](SECURITY.md)
 
-**v1.0.0 · Projeto público de segurança operacional e DevSecOps**  
+**v1.0.1 · Projeto público de segurança operacional e DevSecOps**  
 Autor: [Felipe Silva](https://github.com/felipewatter) · [Documentação em inglês](README.en.md)
 
 </div>
@@ -229,7 +229,7 @@ O workflow `.github/workflows/ci.yml` automatiza:
 2. Instalação do pacote sem dependências de execução, validação de sintaxe e testes unitários;
 3. Testes de baseline aprovado, contrato de acesso e candidato propositalmente inseguro;
 4. Geração de artefatos apenas depois de sucesso total;
-5. Criação automática e única do release `v1.0.0`, com ZIP e checksum SHA-256, após uma submissão à `main` que passe em toda a matriz.
+5. Criação automática e única do release `v1.0.1`, com ZIP e checksum SHA-256, após uma submissão à `main` que passe em toda a matriz.
 
 Os gatilhos são `push` para `main`, `push` para tags `v*`, pull requests para `main` e execução manual. **O release ocorre somente no `push` para `main`** após a aprovação dos quatro jobs; não em PRs ou tags isoladas. A permissão padrão é **somente leitura**; somente o job de release recebe `contents: write`. As ações utilizadas são fixadas por **SHA completo** para reduzir dependência de tags mutáveis. O pipeline não usa `pull_request_target` nem executa comandos providos pelo conteúdo das políticas.
 
@@ -245,7 +245,7 @@ python scripts/package.py
 
 A suíte inclui 80 testes automatizados para regras de autorização, precedência, grupos, recursos e arquivos maliciosos, riscos, regressões, códigos de saída, relatórios e workflow da CLI.
 
-O empaquetador gera `dist/sudoboundary-v1.0.0-source.zip` e o respectivo manifesto `.sha256`. As datas internas do ZIP são fixas para estabilidade do artefato. Veja o [plano de validação](docs/VALIDATION.md).
+O empaquetador gera `dist/sudoboundary-v1.0.1-source.zip` e o respectivo manifesto `.sha256`. As datas internas do ZIP são fixas para estabilidade do artefato. Veja o [plano de validação](docs/VALIDATION.md).
 
 ## 11. Segurança, limitações e privacidade
 
